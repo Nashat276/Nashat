@@ -1,0 +1,3 @@
+Nashat Aero v18.1
+Published: 2026-12-31
+Interactive airfoil lab, proof strip, case studies
