@@ -3,42 +3,42 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>نشأت الدهون — هندسة طيران تُحسب وتُتحقق</title><meta name="description" content="حاسبات ومختبر جناح تفاعلي وملاحظات هندسة طيران بالعربي والإنجليزي.">
 <link rel="canonical" href="https://nashat276.github.io/Nashat/aero/ar/">
-<meta name="theme-color" content="#07090d"><meta name="build" content="v19-2026-12-31">
+<meta name="theme-color" content="#07090d"><meta name="build" content="v20-2026-12-31">
 <meta property="og:type" content="website"><meta property="og:title" content="نشأت الدهون — هندسة طيران تُحسب وتُتحقق">
 <meta property="og:description" content="حاسبات ومختبر جناح تفاعلي وملاحظات هندسة طيران بالعربي والإنجليزي."><meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Boeing_737_wing.JPG?width=1600">
 <link rel="icon" href="../assets/icon.svg"><link rel="manifest" href="../manifest.webmanifest">
-<link rel="stylesheet" href="../assets/styles.v19.css">
+<link rel="stylesheet" href="../assets/styles.v20.css">
 <link rel="alternate" hreflang="en" href="https://nashat276.github.io/Nashat/aero/">
 <link rel="alternate" hreflang="ar" href="https://nashat276.github.io/Nashat/aero/ar/">
 </head><body><a class="skip" href="#main">Skip</a>
-<header class="nav"><a class="brand" href="index.html"><span class="mark">✈</span> Nashat<span class="accent">.aero</span></a>
+<header class="nav"><a class="brand" href="index.html">Nashat<span class="accent">.aero</span></a>
 <nav aria-label="Main"><a href="index.html">الرئيسية</a><a href="calculators/index.html">الحاسبات</a><a href="learn/index.html">تعلّم</a><a href="about/index.html">عنّي</a><a href="../index.html">English</a></nav></header>
 <main id="main">
 <section class="hero-real">
 <img class="bg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Boeing_737_wing.JPG?width=1600" alt="جناح طائرة حقيقي فوق الغيوم" fetchpriority="high">
-<div class="inner"><p class="eyebrow">مهندس طيران · الأردن</p>
-<h1>الجناح ما بيكذب. <em>احسبه.</em></h1><p class="lead">حاسبات طيران ومختبر جناح تفاعلي وملاحظات قصيرة موثقة — بالعربي والإنجليزي.</p>
+<div class="inner"><p class="eyebrow">مهندس طيران</p>
+<h1>الجناح ما بيكذب. <em>احسبه.</em></h1><p class="lead">حاسبات ومختبر جناح. عربي وإنجليزي.</p>
 <div class="cta-row"><a class="btn btn-start" href="calculators/index.html">افتح الحاسبات</a><a class="btn ghost" href="#lab">جرّب مختبر الجناح</a></div></div>
-<span class="credit">جناح Boeing 737-800 حقيقي · صورة: Steven Lek · ملكية عامة</span></section>
-<div class="proof3"><div><b>JUST · جيد جدًا</b><span>بكالوريوس هندسة طيران</span></div><div><b>سلاح الجو الملكي</b><span>تدريب عملي 2025</span></div><div><b>هياكل · FEA · MRO</b><span>ANSYS · Creo · MATLAB</span></div></div>
-<section class="lab" id="lab"><div class="lab-head"><div><p class="eyebrow">مختبر تفاعلي</p><h2>طيّر الجناح. اكتشف الانهيار.</h2></div><p>حرّك الزاوية والسرعة والانحناء، وشوف الرفع والمقاومة لحظيًا.</p></div>
+<span class="credit">جناح Boeing 737. Steven Lek. ملكية عامة.</span></section>
+<div class="proof3"><div><b>JUST</b><span>بكالوريوس، جيد جدًا</span></div><div><b>سلاح الجو الملكي</b><span>تدريب عملي 2025</span></div><div><b>هياكل، FEA، MRO</b><span>ANSYS، Creo، MATLAB</span></div></div>
+<section class="lab" id="lab"><div class="lab-head"><div><p class="eyebrow">أولًا</p><h2>جرّب الجناح</h2></div><p>زاوية. سرعة. انحناء.</p></div>
 <div class="lab-grid"><canvas data-airfoil-lab width="960" height="540" role="img" aria-label="Interactive airfoil airflow simulation"></canvas>
 <div class="lab-panel">
 <label>زاوية الهجوم <output data-aoa-out>4°</output><input data-aoa type="range" min="-4" max="18" step="0.5" value="4"></label>
 <label>سرعة الهواء <output data-speed-out>55 m/s</output><input data-speed type="range" min="20" max="90" step="1" value="55"></label>
 <label>الانحناء <output data-camber-out>2%</output><input data-camber type="range" min="0" max="6" step="0.5" value="2"></label>
-<div class="gauges"><div class="gauge"><span>الرفع</span><b data-lift>—</b><div class="meter"><i data-lift-bar></i></div></div>
-<div class="gauge"><span>المقاومة</span><b data-drag>—</b><div class="meter"><i data-drag-bar></i></div></div></div>
+<div class="gauges"><div class="gauge"><span>الرفع</span><b data-lift>0</b><div class="meter"><i data-lift-bar></i></div></div>
+<div class="gauge"><span>المقاومة</span><b data-drag>0</b><div class="meter"><i data-drag-bar></i></div></div></div>
 <p class="lab-status" data-lab-status aria-live="polite"></p>
-<p class="sub">L/D <strong data-ld>—</strong> · 16 m²</p>
+<p class="sub">L/D <strong data-ld>0</strong>  16 m²</p>
 </div></div></section>
-<section class="section"><div class="section-head"><h2>ثلاث حاسبات، بلا لفّ</h2><a class="view-all" href="calculators/index.html">الكل ←</a></div>
-<div class="grid"><a class="card" href="tools/wing-loading/index.html"><h3>حمل الجناح</h3><p>الكتلة لكل متر مربع.</p><strong>→</strong></a><a class="card" href="tools/lift/index.html"><h3>تقدير الرفع</h3><p>الرفع عند سرعة معينة.</p><strong>→</strong></a><a class="card" href="tools/reynolds/index.html"><h3>رقم رينولدز</h3><p>انسيابي أم مضطرب؟</p><strong>→</strong></a></div></section>
-<section class="section"><div class="section-head"><h2>اقرأ بعمق</h2><a class="view-all" href="learn/index.html">الكل ←</a></div>
-<div class="grid"><a class="card" href="learn/wing-load-path.html"><h3>كيف يصل الرفع لجسم الطائرة؟</h3><strong>→</strong></a><a class="card" href="learn/fea-mesh-checks.html"><h3>هل نتيجة FEA تستحق الثقة؟</h3><strong>→</strong></a><a class="card" href="learn/winglets-explained.html"><h3>ليش الوينغليت بيوفر وقود؟</h3><strong>→</strong></a></div>
-<figure style="margin:28px 0 0"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Winglet_SAS.jpg?width=1200" alt="Winglet" loading="lazy" style="width:100%;border-radius:22px;display:block">
-<figcaption class="sub" style="margin-top:8px">وينغليت حقيقي · صورة: Kefi · CC0</figcaption></figure></section>
-</main><footer><p>© 2026 Nashat Aldhoun · Irbid, Jordan · تعليمي — مش اعتماد صلاحية طيران. · <b>v19</b></p></footer>
-<script src="../assets/app.v19.js" defer></script>
-<nav class="bottom-nav" aria-label="Phone navigation"><a href="index.html"><span aria-hidden="true">⌂</span>الرئيسية</a><a href="calculators/index.html"><span aria-hidden="true">▦</span>الحاسبات</a><a href="learn/index.html"><span aria-hidden="true">▤</span>تعلّم</a><a href="about/index.html"><span aria-hidden="true">✈</span>عنّي</a></nav>
+<section class="section"><div class="section-head"><h2>بعدها احسب</h2><a class="view-all" href="calculators/index.html">الكل</a></div>
+<div class="grid"><a class="card" href="../tools/wing-loading/index.html"><h3>حمل الجناح</h3><p>الكتلة لكل مساحة جناح.</p></a><a class="card" href="../tools/lift/index.html"><h3>تقدير الرفع</h3><p>الرفع من السرعة.</p></a><a class="card" href="../tools/reynolds/index.html"><h3>رقم رينولدز</h3><p>نظام الانسياب.</p></a></div></section>
+<section class="section"><div class="section-head"><h2>بعدها اقرأ</h2><a class="view-all" href="learn/index.html">الكل</a></div>
+<div class="grid"><a class="card" href="learn/wing-load-path.html"><h3>كيف يصل الرفع لجسم الطائرة؟</h3></a><a class="card" href="learn/fea-mesh-checks.html"><h3>هل نتيجة FEA تستحق الثقة؟</h3></a><a class="card" href="learn/winglets-explained.html"><h3>ليش الوينغليت بيوفر وقود؟</h3></a></div>
+<figure class="winglet"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Winglet_SAS.jpg?width=1200" alt="Winglet" loading="lazy">
+<figcaption>وينغليت. Kefi. CC0.</figcaption></figure></section>
+</main><footer><p>Nashat Aldhoun</p></footer>
+<script src="../assets/app.v20.js" defer></script>
+<nav class="bottom-nav" aria-label="Phone navigation"><a href="index.html">الرئيسية</a><a href="calculators/index.html">الحاسبات</a><a href="learn/index.html">تعلّم</a><a href="about/index.html">عنّي</a></nav>
 </body></html>
