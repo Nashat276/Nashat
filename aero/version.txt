@@ -1,3 +1,3 @@
-Nashat Aero v18.1
+Nashat Aero v19
 Published: 2026-12-31
-Interactive airfoil lab, proof strip, case studies
+Clean homepage, real Boeing 737 wing photo, less text
