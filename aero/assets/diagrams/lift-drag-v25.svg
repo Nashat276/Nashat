@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Lift, induced drag and the tip vortex, explained simply">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#07090d"/></linearGradient>
+<linearGradient id="wing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9e6f7"/><stop offset=".55" stop-color="#7fa8d8"/><stop offset="1" stop-color="#33527d"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e8c98e"/><stop offset="1" stop-color="#b98a45"/></linearGradient>
+<marker id="ahB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6a9eea"/></marker>
+<marker id="ahG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4caf7d"/></marker>
+<marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e87461"/></marker>
+<marker id="ahGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e8c98e"/></marker>
+<marker id="ahP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9c72d4"/></marker>
+<pattern id="dots" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#ffffff" opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/><rect width="1200" height="675" fill="url(#dots)"/>
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}.t{font-size:46px;font-weight:800;fill:#f4f1e8}.s{font-size:27px;fill:#b9c2d0}.l{font-size:30px;font-weight:700;fill:#f4f1e8}.m{font-size:25px;fill:#c7d2e2}.step{font-size:25px;font-weight:650;fill:#eef2f8}.num{font-size:25px;font-weight:800;fill:#0b1220}</style>
+<text class="t" x="56" y="76">Lift has a price</text>
+<text class="s" x="56" y="118">The wing pushes air down. That tilt is the bill.</text>
+<!-- streamlines above -->
+<g fill="none" stroke="#6a9eea" stroke-width="5" stroke-linecap="round" opacity=".9">
+<path d="M70 250 C300 235 430 150 650 205 C760 232 850 250 930 262" marker-end="url(#ahB)"/>
+<path d="M70 305 C300 300 450 215 660 262 C770 286 855 300 925 310" marker-end="url(#ahB)"/>
+<path d="M70 455 C320 470 560 455 790 425" stroke="#4d6f9e" marker-end="url(#ahB)"/>
+<path d="M70 505 C330 515 580 500 800 465" stroke="#3d5a80" marker-end="url(#ahB)"/>
+</g>
+<!-- airfoil -->
+<path d="M150 392 C300 300 560 278 790 352 C800 356 798 368 784 372 C560 420 300 430 168 408 C148 404 140 400 150 392 Z" fill="url(#wing)" stroke="#eaf2ff" stroke-width="4"/>
+<path d="M150 392 C300 300 560 278 790 352" fill="none" stroke="#ffffff" stroke-width="3" opacity=".65"/>
+<!-- pressure signs -->
+<g font-size="34" font-weight="800"><text x="330" y="255" fill="#6a9eea">− − −</text><text x="330" y="478" fill="#e8c98e">+ + +</text></g>
+<text class="m" x="250" y="225">low pressure</text>
+<text class="m" x="250" y="520">high pressure</text>
+<!-- lift tilted -->
+<path d="M500 372 L448 178" stroke="#4caf7d" stroke-width="11" stroke-linecap="round" marker-end="url(#ahG)"/>
+<text class="l" x="470" y="175" fill="#7ed6a5">Lift</text>
+<text class="m" x="470" y="208">tilts back</text>
+<!-- induced drag -->
+<path d="M520 388 L735 388" stroke="#e87461" stroke-width="11" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text class="l" x="545" y="442" fill="#f0a196">Induced drag</text>
+<!-- downwash -->
+<path d="M850 360 C900 400 920 440 928 492" fill="none" stroke="#9c72d4" stroke-width="6" stroke-dasharray="12 10" marker-end="url(#ahP)"/>
+<text class="m" x="838" y="345">air down</text>
+<!-- tip vortex spiral -->
+<g fill="none" stroke="#9c72d4" stroke-linecap="round">
+<path d="M1015 300 m-88 0 a88 88 0 1 1 88 88 a66 66 0 1 0 -66 -66 a44 44 0 1 1 44 44 a24 24 0 1 0 -24 -24" stroke-width="8"/>
+<path d="M1015 300 m-104 -40 a112 112 0 0 1 96 -58" stroke-width="5" opacity=".55"/>
+</g>
+<circle cx="1015" cy="300" r="10" fill="#c9a7f2"/>
+<text class="l" x="1015" y="455" text-anchor="middle">Tip vortex</text>
+<text class="m" x="1015" y="492" text-anchor="middle">a winglet weakens it</text>
+<rect x="48" y="548" width="1104" height="72" rx="18" fill="#101827" stroke="#26344a"/><circle cx="96" cy="584" r="19" fill="#e8c98e"/><text class="num" x="96" y="593" text-anchor="middle">1</text><text class="step" x="128" y="593">Wing pushes air down</text><circle cx="470" cy="584" r="19" fill="#e8c98e"/><text class="num" x="470" y="593" text-anchor="middle">2</text><text class="step" x="502" y="593">Lift tilts backwards</text><circle cx="844" cy="584" r="19" fill="#e8c98e"/><text class="num" x="844" y="593" text-anchor="middle">3</text><text class="step" x="876" y="593">Tilt = induced drag</text><text x="56" y="650" font-size="21" fill="#8fa0b5">Nashat Aldhoun · original diagram · assumptions in the article</text></svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Mesh convergence: coarse, fine, and the answer settling">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#07090d"/></linearGradient>
+<linearGradient id="wing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9e6f7"/><stop offset=".55" stop-color="#7fa8d8"/><stop offset="1" stop-color="#33527d"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e8c98e"/><stop offset="1" stop-color="#b98a45"/></linearGradient>
+<marker id="ahB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6a9eea"/></marker>
+<marker id="ahG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4caf7d"/></marker>
+<marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e87461"/></marker>
+<marker id="ahGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e8c98e"/></marker>
+<marker id="ahP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9c72d4"/></marker>
+<pattern id="dots" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#ffffff" opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/><rect width="1200" height="675" fill="url(#dots)"/>
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}.t{font-size:46px;font-weight:800;fill:#f4f1e8}.s{font-size:27px;fill:#b9c2d0}.l{font-size:30px;font-weight:700;fill:#f4f1e8}.m{font-size:25px;fill:#c7d2e2}.step{font-size:25px;font-weight:650;fill:#eef2f8}.num{font-size:25px;font-weight:800;fill:#0b1220}</style>
+<text class="t" x="56" y="76">Trust it when it stops moving</text>
+<text class="s" x="56" y="118">Same model, finer mesh, smaller change each time.</text>
+<rect x="56" y="150" width="300" height="330" rx="20" fill="#101827" stroke="#26344a"/>
+    <text class="l" x="206" y="200" text-anchor="middle">Coarse mesh</text>
+    <text class="m" x="206" y="235" text-anchor="middle">18,000 elements · 182 MPa</text>
+    <clipPath id="clip56"><path d="M111 275 h150 v70 h55 v105 h-205 z"/></clipPath>
+    <path d="M111 275 h150 v70 h55 v105 h-205 z" fill="#1c2c47" stroke="#9db9dd" stroke-width="4"/>
+    <g clip-path="url(#clip56)" stroke="#6a9eea" stroke-width="3" opacity=".9"><path d="M111 260 V465"/><path d="M152 260 V465"/><path d="M193 260 V465"/><path d="M234 260 V465"/><path d="M275 260 V465"/><path d="M316 260 V465"/><path d="M96 275 H331"/><path d="M96 319 H331"/><path d="M96 362 H331"/><path d="M96 406 H331"/><path d="M96 450 H331"/></g><circle cx="184" cy="385" r="27" fill="#0b1220" stroke="#e8c98e" stroke-width="5"/>
+    <circle cx="261" cy="345" r="13" fill="#e87461"/><text class="m" x="206" y="468" text-anchor="middle">hot spot</text><rect x="386" y="150" width="300" height="330" rx="20" fill="#101827" stroke="#26344a"/>
+    <text class="l" x="536" y="200" text-anchor="middle">Fine mesh</text>
+    <text class="m" x="536" y="235" text-anchor="middle">140,000 elements · 201 MPa</text>
+    <clipPath id="clip386"><path d="M441 275 h150 v70 h55 v105 h-205 z"/></clipPath>
+    <path d="M441 275 h150 v70 h55 v105 h-205 z" fill="#1c2c47" stroke="#9db9dd" stroke-width="4"/>
+    <g clip-path="url(#clip386)" stroke="#4caf7d" stroke-width="3" opacity=".9"><path d="M441 260 V465"/><path d="M458 260 V465"/><path d="M475 260 V465"/><path d="M492 260 V465"/><path d="M509 260 V465"/><path d="M526 260 V465"/><path d="M544 260 V465"/><path d="M561 260 V465"/><path d="M578 260 V465"/><path d="M595 260 V465"/><path d="M612 260 V465"/><path d="M629 260 V465"/><path d="M646 260 V465"/><path d="M426 275 H661"/><path d="M426 292 H661"/><path d="M426 310 H661"/><path d="M426 328 H661"/><path d="M426 345 H661"/><path d="M426 362 H661"/><path d="M426 380 H661"/><path d="M426 398 H661"/><path d="M426 415 H661"/><path d="M426 432 H661"/><path d="M426 450 H661"/></g><circle cx="514" cy="385" r="27" fill="#0b1220" stroke="#e8c98e" stroke-width="5"/>
+    <circle cx="591" cy="345" r="13" fill="#e87461"/><text class="m" x="536" y="468" text-anchor="middle">hot spot</text><path d="M365 315 H378" stroke="#e8c98e" stroke-width="8" marker-end="url(#ahGold)"/>
+<!-- chart -->
+<rect x="716" y="150" width="428" height="330" rx="20" fill="#101827" stroke="#26344a"/>
+<text class="l" x="930" y="200" text-anchor="middle">The answer settles</text>
+<path d="M790 430 H1090 M790 430 V250" stroke="#8fa0b5" stroke-width="4"/>
+<path d="M790 392 H1090" stroke="#e8c98e" stroke-width="4" stroke-dasharray="12 9"/>
+<text class="m" x="1086" y="382" text-anchor="end">settled value</text>
+<path d="M815 285 C880 330 950 372 1075 388" fill="none" stroke="#6a9eea" stroke-width="7" stroke-linecap="round"/>
+<g fill="#e8c98e" stroke="#0b1220" stroke-width="3"><circle cx="825" cy="292" r="12"/><circle cx="930" cy="352" r="12"/><circle cx="1055" cy="386" r="12"/></g>
+<text class="m" x="825" y="268" text-anchor="middle">182</text>
+<text class="m" x="930" y="330" text-anchor="middle">196</text>
+<text class="m" x="1055" y="362" text-anchor="middle">201 MPa</text>
+<text x="878" y="300" font-size="25" font-weight="700" fill="#e87461">+7.7%</text>
+<text x="982" y="338" font-size="25" font-weight="700" fill="#7ed6a5">+2.5%</text>
+<text class="m" x="930" y="468" text-anchor="middle">change shrinks → believable</text>
+<rect x="48" y="548" width="1104" height="72" rx="18" fill="#101827" stroke="#26344a"/><circle cx="96" cy="584" r="19" fill="#e8c98e"/><text class="num" x="96" y="593" text-anchor="middle">1</text><text class="step" x="128" y="593">Run it coarse</text><circle cx="470" cy="584" r="19" fill="#e8c98e"/><text class="num" x="470" y="593" text-anchor="middle">2</text><text class="step" x="502" y="593">Refine and run again</text><circle cx="844" cy="584" r="19" fill="#e8c98e"/><text class="num" x="844" y="593" text-anchor="middle">3</text><text class="step" x="876" y="593">Small change? Trust it</text><text x="56" y="650" font-size="21" fill="#8fa0b5">Nashat Aldhoun · original diagram · assumptions in the article</text></svg>
