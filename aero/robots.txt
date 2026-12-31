@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nashat276.github.io/Nashat/aero/sitemap.xml
