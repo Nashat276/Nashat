@@ -1,0 +1,7 @@
+FEA TRUST CHECKLIST - Nashat.aero
+1 Mesh convergence: refine until answer stops moving (<5%)
+2 Boundary conditions match reality
+3 Units consistent
+4 Hand calculation agrees in order of magnitude
+5 Peak location makes physical sense
+6 Model limits stated
