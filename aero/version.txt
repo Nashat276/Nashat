@@ -1,3 +1,3 @@
-Nashat Aero v29
+Nashat Aero v30
 Published: 2026-12-31
-Industry section: news, drones, factories, companies; symbolic diagrams removed; animated real-photo cards
+Three evidence images replaced: sunset winglet, inside a lightweight wing, FEA stress model
