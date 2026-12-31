@@ -1,54 +1,18 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nashat Aldhoun — Aircraft engineering, calculated and verified</title><meta name="description" content="Aircraft engineering notes about one thing: how a wing really works.">
-<link rel="canonical" href="https://nashat276.github.io/Nashat/aero/">
-<meta name="theme-color" content="#07090d"><meta name="build" content="v27-2026-12-31">
-<meta property="og:type" content="website"><meta property="og:title" content="Nashat Aldhoun — Aircraft engineering, calculated and verified">
-<meta property="og:description" content="Aircraft engineering notes about one thing: how a wing really works."><meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Boeing_737_wing.JPG/1920px-Boeing_737_wing.JPG">
-<link rel="icon" href="assets/icon.svg"><link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="assets/styles.v27.css">
-<link rel="alternate" hreflang="en" href="https://nashat276.github.io/Nashat/aero/">
-<link rel="alternate" hreflang="ar" href="https://nashat276.github.io/Nashat/aero/ar/">
-</head><body><a class="skip" href="#main">Skip</a>
-<header class="nav"><a class="brand" href="index.html">Nashat<span class="accent">.aero</span></a>
-<nav aria-label="Main"><a href="index.html">Home</a><a href="learn/index.html">Learn</a><a href="about/index.html">About</a><a href="ar/index.html">العربية</a></nav></header>
-<main id="main">
-<section class="hero-real">
-<img class="bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Boeing_737_wing.JPG/1920px-Boeing_737_wing.JPG" alt="A real aircraft wing above the clouds" fetchpriority="high">
-<div class="inner"><p class="eyebrow">Aeronautical engineer</p>
-<h1>The wing doesn't lie. <em>Understand it.</em></h1><p class="lead">I'm Nashat Aldhoun, an aeronautical engineer. Here I explain how a wing really works — in three short notes.</p>
-<div class="cta-row"><a class="btn btn-start" href="#story">Follow the wing</a></div></div>
-</section>
-<section class="watch reveal"><p class="eyebrow">Watch the air</p><h2>See the vortex a wing leaves behind.</h2><p class="sub">Real flight, real smoke: the swirl rolling off each wingtip is the price of lift — and the thing a winglet is built to weaken.</p><video autoplay muted loop playsinline preload="metadata" poster="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Airplane_vortex_edit.jpg/1920px-Airplane_vortex_edit.jpg"><source src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Lift-induced_vortices_behind_aircraft_%28DLR_demonstration%29.ogv" type="video/ogg"></video></section>
-<section class="story" id="story"><div class="story-head reveal"><p class="eyebrow">One goal</p><h2>How does a wing earn its lift?</h2><p class="sub">Every image answers one part of that question.</p></div><div class="story-grid">
-<div class="story-item reveal"><h3><small>01 — SAVE</small>Why does a winglet save fuel?</h3><a class="story-card" href="learn/winglets-explained.html" aria-label="Why does a winglet save fuel?"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Airplane_vortex_edit.jpg/1920px-Airplane_vortex_edit.jpg" alt="SAS winglet against a blue sky"></a></div>
-<div class="story-item reveal"><h3><small>02 — CARRY</small>How does lift reach the fuselage?</h3><a class="story-card" href="learn/wing-load-path.html" aria-label="How does lift reach the fuselage?"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Wing_structure.jpg" alt="Airbus A340 wingtip above Austria" loading="lazy"></a></div>
-<div class="story-item reveal"><h3><small>03 — VERIFY</small>When should an engineer trust the model?</h3><a class="story-card" href="learn/fea-mesh-checks.html" aria-label="When should an engineer trust the model?"><img class="diagram-img" src="https://upload.wikimedia.org/wikipedia/commons/8/80/Example_of_2D_mesh.png" alt="Mesh convergence chart" loading="lazy"></a></div>
-</div></section>
-<section class="expertise reveal"><p class="eyebrow">Expertise</p><h2>Four lenses. One aircraft.</h2><div class="exp-grid">
-<div class="exp"><b>Aerodynamics</b><p>Lift, drag and the price every wing pays for flying.</p></div>
-<div class="exp"><b>Structures</b><p>How loads travel through skin, ribs, spars and joints.</p></div>
-<div class="exp"><b>FEA &amp; verification</b><p>Models checked against hand calculations, never trusted blindly.</p></div>
-<div class="exp"><b>MRO mindset</b><p>Inspection discipline learned where aircraft are kept flying.</p></div>
-</div></section>
-<section class="method reveal"><p class="eyebrow">Method</p><h2>How every note is built.</h2><div class="method-grid">
-<div class="step"><i>01</i><b>Question</b><p>One real engineering question, stated plainly.</p></div>
-<div class="step"><i>02</i><b>Model</b><p>The simplest model that still tells the truth.</p></div>
-<div class="step"><i>03</i><b>Check</b><p>Numbers verified against primary sources — NASA, FAA, NIST.</p></div>
-<div class="step"><i>04</i><b>Explain</b><p>Plain words first. Equations only where they earn it.</p></div>
-</div></section>
-<section class="notes reveal"><p class="eyebrow">Flight Notes</p><h2>Read the engineering.</h2><div class="notes-list">
-<a href="learn/winglets-explained.html"><b>Why bending the wingtip saves fuel</b><span>AERODYNAMICS</span></a>
-<a href="learn/wing-load-path.html"><b>How lift reaches the fuselage</b><span>STRUCTURES</span></a>
-<a href="learn/fea-mesh-checks.html"><b>When an FEA result deserves trust</b><span>FEA</span></a>
-<a href="learn/hand-calc-vs-fea.html"><b>When a hand calculation overrules FEA</b><span>VERIFICATION</span></a>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nashat Aldhoun — Aircraft Structures & FEA</title><meta name="description" content="Aircraft structures and FEA: models checked by hand, explained with their limits."><link rel="canonical" href="https://nashat276.github.io/Nashat/aero/">
+<meta name="theme-color" content="#07090d"><meta name="build" content="v28-2026-12-31"><meta property="og:type" content="website"><meta property="og:title" content="Nashat Aldhoun — Aircraft Structures & FEA"><meta property="og:description" content="Aircraft structures and FEA: models checked by hand, explained with their limits."><meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Winglet_SAS.jpg/1920px-Winglet_SAS.jpg">
+<link rel="icon" href="assets/icon.svg"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="assets/styles.v28.css">
+<link rel="alternate" hreflang="en" href="https://nashat276.github.io/Nashat/aero/"><link rel="alternate" hreflang="ar" href="https://nashat276.github.io/Nashat/aero/ar/"></head>
+<body><a class="skip" href="#main">Skip</a><header class="nav"><a class="brand" href="index.html">Nashat<span class="accent">.aero</span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="learn/index.html">Learn</a><a href="about/index.html">About</a><a href="ar/index.html">العربية</a></nav></header>
+<main id="main"><section class="hero28"><img class="bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Winglet_SAS.jpg/1920px-Winglet_SAS.jpg" alt="Real Boeing 737 winglet" fetchpriority="high"><div class="inner"><p class="eyebrow">Nashat Aldhoun · Aircraft Structures & FEA</p><h1>I model the wing.<br>Then I check it before believing it.</h1><p class="lead">Aeronautical engineer focused on wing load paths, finite element analysis, and hand-calculation checks. This site shows the work: question, evidence, and honest limits.</p><div class="cta-row"><a class="btn btn-start" href="#work">View selected work</a><a class="btn ghost" href="https://www.linkedin.com/in/nashat-al-dhoun/" rel="noopener">LinkedIn</a></div></div></section>
+<div class="proofline"><span>BSc Aeronautical Engineering</span><span>Structures & stress</span><span>FEA & mesh convergence</span><span>Hand-calculation validation</span></div>
+<section class="work" id="work"><div class="work-head reveal"><p class="eyebrow">Selected work</p><h2>Three questions. Three pieces of evidence.</h2><p class="sub">Not an aircraft photo gallery. Each case starts with an engineering question and ends with a number or a decision.</p></div><article class="case reveal"><div class="case-media"><video autoplay muted loop playsinline preload="metadata" poster="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Airplane_vortex_edit.jpg/1920px-Airplane_vortex_edit.jpg"><source src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Lift-induced_vortices_behind_aircraft_%28DLR_demonstration%29.ogv" type="video/ogg"></video></div><div><p class="eyebrow">01 · Aerodynamics</p><h3>Why does bending the wingtip save fuel?</h3><p>Real smoke shows the vortex forming. The case turns it into a number: how much induced drag disappears, and under what assumptions.</p><p class="evidence">Worked example: about 26 N saved, 7%, under stated assumptions.</p><a class="read" href="learn/winglets-explained.html">Read the case</a></div></article><article class="case reveal"><div class="case-media"><div class="loadpath" aria-label="Load path"><div>Skin</div><div>Ribs</div><div>Spars</div><div>Centre box</div></div></div><div><p class="eyebrow">02 · Structures</p><h3>How does lift reach the fuselage?</h3><p>Lift does not jump to the fuselage. It travels: skin, ribs, spars, then the centre box. Every step has a job.</p><p class="evidence">The load path is the design. Break it, and the wing fails.</p><a class="read" href="learn/wing-load-path.html">Read the case</a></div></article><article class="case reveal"><div class="case-media"><div class="numbers"><div><b>182</b><span>MPa · coarse</span></div><div><b>196</b><span>MPa · +7.7%</span></div><div><b>201</b><span>MPa · +2.5%</span></div></div></div><div><p class="eyebrow">03 · Verification</p><h3>When does an FEA result deserve trust?</h3><p>A model without mesh convergence is just a coloured picture. Here the number moves, settles, and only then earns a decision.</p><p class="evidence">182 → 196 → 201 MPa: the change shrinks, confidence grows.</p><a class="read" href="learn/fea-mesh-checks.html">Read the case</a></div></article></section>
+<section class="capabilities reveal"><div><b>Structures</b><p>Load paths, spars and ribs that carry real force.</p></div><div><b>FEA</b><p>Modelling, meshing, and stated model limits.</p></div><div><b>Validation</b><p>Hand checks and primary sources before any claim.</p></div><div><b>Communication</b><p>Hard engineering in plain words, Arabic and English.</p></div></section>
+<section class="notes reveal"><p class="eyebrow">Engineering notes</p><div class="notes-list">
+<a href="learn/hand-calc-vs-fea.html"><b>When a hand calculation overrules FEA</b><span>FEA</span></a>
 <a href="learn/modal-analysis-basics.html"><b>What modal analysis is really solving</b><span>DYNAMICS</span></a>
 <a href="learn/mro-inspection-mindset.html"><b>What overhaul discipline teaches</b><span>MRO</span></a>
-</div></section>
-<section class="principle reveal"><p>Calculate it. Check it. <em>Then</em> believe it.</p></section>
-<section class="closing reveal"><h2>Want the engineer behind the wing?</h2><p>Background, training and tools — or connect directly.</p><div class="cta-row"><a class="btn" href="about/index.html">About me</a><a class="btn ghost" href="https://www.linkedin.com/in/nashat-al-dhoun/" rel="noopener">LinkedIn</a></div></section>
-</main><footer><p>Nashat Aldhoun</p></footer>
-<script src="assets/app.v27.js" defer></script>
-<nav class="bottom-nav" aria-label="Phone navigation"><a href="index.html" aria-current="page">Home</a><a href="learn/index.html">Learn</a><a href="about/index.html">About</a></nav>
-</body></html>
+<a href="glossary/index.html"><b>Engineering glossary EN / AR</b><span>GLOSSARY</span></a></div></section>
+<section class="closing reveal"><h2>Want an engineer who checks before believing?</h2><p>Background and training on the About page, or connect directly on LinkedIn.</p><div class="cta-row"><a class="btn" href="about/index.html">About me</a><a class="btn ghost" href="https://www.linkedin.com/in/nashat-al-dhoun/" rel="noopener">LinkedIn</a></div></section>
+</main><footer><p>Nashat Aldhoun</p></footer><script src="assets/app.v28.js" defer></script>
+<nav class="bottom-nav" aria-label="Phone navigation"><a href="index.html" aria-current="page">Home</a><a href="learn/index.html">Learn</a><a href="about/index.html">About</a></nav></body></html>

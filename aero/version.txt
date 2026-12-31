@@ -1,3 +1,3 @@
-Nashat Aero v27
+Nashat Aero v28
 Published: 2026-12-31
-Real photos and DLR vortex video replace diagrams, proof line removed from home
+Owner rebuild: structures/FEA positioning, evidence-first cases, real winglet hero
