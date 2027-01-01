@@ -1,3 +1,3 @@
-Nashat Aero v36
+Nashat Aero v37
 Published: 2027-01-02
-Performance and SEO update: local responsive AVIF/WebP images (SVG-wrapped for text-only GitHub push), photo credits, canonical/OG/hreflang completed, sitemap industry pages; navy & gold identity and AdSense preserved
+Skills-applied update: UI UX Pro Max touch targets/contrast/safe-area, Security Audit RSS XSS hardening (inert parsing + https-only URLs), image prompt pack for hero, Agent Skills test-first verification; navy & gold identity and AdSense preserved
