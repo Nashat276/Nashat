@@ -1,3 +1,3 @@
-Nashat Aero v37
+Nashat Aero v38
 Published: 2027-01-02
-Skills-applied update: UI UX Pro Max touch targets/contrast/safe-area, Security Audit RSS XSS hardening (inert parsing + https-only URLs), image prompt pack for hero, Agent Skills test-first verification; navy & gold identity and AdSense preserved
+Magazine & sources hub: 3 original articles EN+AR (SAF, maintenance checks, airport economics), 38-source directory (regulators, manufacturers, airlines, airports, magazines, space, data), live news expanded to 14 feeds with safety/space filters, ads.txt authorized seller line added for AdSense; navy & gold identity and AdSense preserved

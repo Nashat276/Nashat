@@ -1,2 +1,1 @@
-# No advertising is active on this site yet.
-# After real AdSense approval the owner adds the authorized seller line here.
+google.com, pub-1630985347465768, DIRECT, f08c47fec0942fa0
