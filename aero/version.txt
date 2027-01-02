@@ -1,3 +1,3 @@
-Nashat Aero v40
+Nashat Aero v41
 Published: 2027-01-02
-Visitor benefit on first screen (learn, calculators, live news, magazine, projects), 19 RSS sources refreshed every minute with publish time and original links, unified menu system phone+laptop, AdSense preserved
+Contrast repair: beige/cream section backgrounds removed, fixed navy/gold identity in both colour schemes, benefit cards readable, active bottom-nav label navy on gold, AdSense preserved
