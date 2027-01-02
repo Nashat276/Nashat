@@ -1,3 +1,3 @@
-Nashat Aero v44
+Nashat Aero v45
 Published: 2027-01-02
-Organized: unified nav with Explore, phone bottom nav, jump bars, footer site map, events hub tabs/levels/progress/swap with shared EN/AR code; AdSense preserved
+Audit cleanup: dead duplicate live-news/ticker/statband removed, explore canonical/og/hreflang, aria-current fixed, manifest scope, newsletter dead-end redirected to magazine, outdated monetization text corrected, AR magazine added to feeds
