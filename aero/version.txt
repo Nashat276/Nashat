@@ -1,3 +1,3 @@
-Nashat Aero v42
+Nashat Aero v43
 Published: 2027-01-02
-Slim home: duplicate sections removed, daily challenge + lift lab + streak added, AdSense preserved
+Stronger events: golden-gates flight game, engineer decision scenarios, interactive route planner EN/AR; AdSense preserved
